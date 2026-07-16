@@ -188,10 +188,12 @@ header p {
     overflow-x: auto;
 }
 
-.cmd-example::before {
-    content: '$ ';
+.cmd-example code {
     color: var(--accent-color);
     font-weight: bold;
+    background: rgba(0,0,0,0.3);
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
 }
 
 /* Custom Scrollbar for code blocks */
